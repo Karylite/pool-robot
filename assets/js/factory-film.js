@@ -4,12 +4,12 @@
   const RAW='https://raw.githubusercontent.com/Karylite/pool-robot/main/';
   const asset=p=>/^(https?:|data:|mailto:|tel:)/.test(p)?p:(p.startsWith('assets/')?RAW+p:p);
   const slides=[
-    {title:'Karylite Pool Cleaning Solutions',text:'Wireless robots, wired robots, suction cleaners and surface collectors for residential and commercial pools.',img:'assets/img/products/hero-lineup.jpg',tag:'Brand opening'},
-    {title:'R&D and Assembly',text:'Product development, component inspection, sealing, filtration and assembly are organized around reliable pool-cleaning performance.',img:'assets/img/products/l-series-closeup.jpg',tag:'Research & development'},
-    {title:'Testing and Quality Control',text:'Waterproofing, operation, suction, wall-climbing and waterline-cleaning checks support consistent product delivery.',img:'assets/img/products/spr-shark-underwater.jpg',tag:'Quality control'},
-    {title:'Multi-Scenario Applications',text:'Solutions for private villas, hotels, resorts, commercial pools and small spas, with cleaning modes adapted to different environments.',img:'assets/img/products/lifestyle-villa.jpg',tag:'Applications'},
-    {title:'OEM and ODM Customization',text:'Custom branding, packaging, manuals, accessories and multilingual export materials can be prepared for distributor and brand partners.',img:'assets/img/products/c36-lineup.jpg',tag:'OEM / ODM'},
-    {title:'Packaging and Global Delivery',text:'Product, manual, accessories and export packaging are coordinated for distributor orders and global shipment.',img:'assets/img/products/lifestyle-resort.jpg',tag:'Global delivery'}
+    {title:'Karylite Pool Cleaning Solutions',text:'Wireless robots, wired robots, suction cleaners and surface collectors for residential and commercial pools.',img:'assets/img/factory-film/01-brand-opening.jpg',tag:'Brand opening'},
+    {title:'R&D and Assembly',text:'Product development, component inspection, sealing, filtration and assembly are organized around reliable pool-cleaning performance.',img:'assets/img/factory-film/02-rd-assembly.jpg',tag:'Research & development'},
+    {title:'Testing and Quality Control',text:'Waterproofing, operation, suction, wall-climbing and waterline-cleaning checks support consistent product delivery.',img:'assets/img/factory-film/03-testing-qc.jpg',tag:'Quality control'},
+    {title:'Multi-Scenario Applications',text:'Solutions for private villas, hotels, resorts, commercial pools and small spas, with cleaning modes adapted to different environments.',img:'assets/img/factory-film/04-applications.jpg',tag:'Applications'},
+    {title:'OEM and ODM Customization',text:'Custom branding, packaging, manuals, accessories and multilingual export materials can be prepared for distributor and brand partners.',img:'assets/img/factory-film/05-oem-odm.jpg',tag:'OEM / ODM'},
+    {title:'Packaging and Global Delivery',text:'Product, manual, accessories and export packaging are coordinated for distributor orders and global shipment.',img:'assets/img/factory-film/06-packaging-delivery.jpg',tag:'Global delivery'}
   ];
   const host=document.getElementById('factoryShowcase');
   if(!host)return;
@@ -36,7 +36,7 @@
     <div class="film-chapters">
       ${slides.map((s,i)=>`<button type="button" class="chapter ${i===0?'active':''}" data-slide="${i}"><b>0${i+1}</b><span>${s.tag}</span></button>`).join('')}
     </div>
-    <p class="film-note">Concept showcase based on Karylite product catalog visuals. It is not a recorded factory tour and does not represent verified factory area, staff count, certifications, capacity or customer data.</p>
+    <p class="film-note">Concept showcase based on generated visual scenes and Karylite product catalog information. It is not a recorded factory tour and does not represent verified factory area, staff count, certifications, capacity or customer data.</p>
   </div>`;
   let current=0, elapsed=0, timer=null, playing=true;
   const DURATION=15, TOTAL=slides.length*DURATION;
