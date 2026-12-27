@@ -1,5 +1,3 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
-
-Sitemap: https://karylite.github.io/pool-robotics/sitemap.xml
+Sitemap: https://www.karylite.com/sitemap.xml
