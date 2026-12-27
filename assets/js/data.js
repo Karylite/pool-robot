@@ -8,43 +8,55 @@ window.KARYLITE_DATA = {
   },
   categories: {
     wireless: {
-      en: 'Wireless Pool Robots', de: 'Kabellose Poolroboter', fr: 'Robots de piscine sans fil', es: 'Robots de piscina inalámbricos',
+      en: 'Wireless Pool Robots', de: 'Kabellose Poolroboter', fr: 'Robots de piscine sans fil', es: 'Robots de piscina inalámbricos', it: 'Robot per piscina senza filo', pt: 'Robôs de piscina sem fio', ar: 'روبوتات حمامات السباحة اللاسلكية',
       img: 'assets/wireless-robot.jpg',
       desc: {
         en: 'Cable-free cleaning with intelligent navigation, wall climbing and long runtime for residential and commercial pools.',
         de: 'Kabellose Reinigung mit intelligenter Navigation, Wandkletterfunktion und langer Laufzeit.',
         fr: 'Nettoyage sans câble avec navigation intelligente, escalade des parois et longue autonomie.',
-        es: 'Limpieza sin cables con navegación inteligente, escalada de paredes y larga autonomía.'
+        es: 'Limpieza sin cables con navegación inteligente, escalada de paredes y larga autonomía.',
+        it: 'Pulizia senza cavo con navigazione intelligente, arrampicata sulle pareti e lunga autonomia.',
+        pt: 'Limpeza sem fio com navegação inteligente, escalada nas paredes e longa autonomia.',
+        ar: 'تنظيف لاسلكي مع ملاحة ذكية وتسلق الجدران ووقت تشغيل طويل لحمامات السباحة المنزلية والتجارية.'
       }
     },
     wired: {
-      en: 'Wired Pool Robots', de: 'Kabelgebundene Poolroboter', fr: 'Robots de piscine filaires', es: 'Robots de piscina con cable',
+      en: 'Wired Pool Robots', de: 'Kabelgebundene Poolroboter', fr: 'Robots de piscine filaires', es: 'Robots de piscina con cable', it: 'Robot per piscina cablati', pt: 'Robôs de piscina com fio', ar: 'روبوتات حمامات السباحة السلكية',
       img: 'assets/wired-robot.jpg',
       desc: {
         en: 'Stable wired power and high-capacity filtration for larger pools, commercial projects and demanding cleaning cycles.',
         de: 'Stabile kabelgebundene Stromversorgung und hohe Filterleistung für größere Pools und Gewerbeobjekte.',
         fr: 'Alimentation filaire stable et filtration haute capacité pour grandes piscines et projets commerciaux.',
-        es: 'Alimentación con cable estable y filtración de alta capacidad para piscinas grandes y proyectos comerciales.'
+        es: 'Alimentación con cable estable y filtración de alta capacidad para piscinas grandes y proyectos comerciales.',
+        it: 'Alimentazione cablata stabile e filtrazione ad alta capacità per piscine grandi e progetti commerciali.',
+        pt: 'Alimentação com fio estável e filtração de alta capacidade para piscinas grandes e projetos comerciais.',
+        ar: 'طاقة سلكية مستقرة وترشيح عالي السعة لحمامات السباحة الكبيرة والمشاريع التجارية ودورات التنظيف المكثفة.'
       }
     },
     suction: {
-      en: 'Underwater Suction Cleaners', de: 'Unterwasser-Saugreiniger', fr: 'Aspirateurs sous-marins', es: 'Aspiradores submarinos',
+      en: 'Underwater Suction Cleaners', de: 'Unterwasser-Saugreiniger', fr: 'Aspirateurs sous-marins', es: 'Aspiradores submarinos', it: 'Aspiratori subacquei', pt: 'Aspiradores subaquáticos', ar: 'مكانس تحت الماء',
       img: 'assets/suction-cleaner.jpg',
       desc: {
         en: 'Compact battery-powered suction units for small pools, spas and targeted debris removal.',
         de: 'Kompakte akkubetriebene Sauggeräte für kleine Pools, Whirlpools und gezielte Schmutzentfernung.',
         fr: 'Aspirateurs compacts sur batterie pour petites piscines, spas et élimination ciblée des débris.',
-        es: 'Aspiradores compactos con batería para piscinas pequeñas, spas y eliminación dirigida de residuos.'
+        es: 'Aspiradores compactos con batería para piscinas pequeñas, spas y eliminación dirigida de residuos.',
+        it: 'Aspiratori compatti a batteria per piccole piscine, spa e rimozione mirata dei detriti.',
+        pt: 'Aspiradores compactos com bateria para piscinas pequenas, spas e remoção direcionada de detritos.',
+        ar: 'وحدات شفط مدمجة تعمل بالبطارية لحمامات السباحة الصغيرة والمنتجعات الصحية وإزالة الحطام المستهدف.'
       }
     },
     surface: {
-      en: 'Surface Leaf Collectors', de: 'Oberflächen-Blattsammler', fr: 'Collecteurs de feuilles de surface', es: 'Colectores de hojas de superficie',
+      en: 'Surface Leaf Collectors', de: 'Oberflächen-Blattsammler', fr: 'Collecteurs de feuilles de surface', es: 'Colectores de hojas de superficie', it: 'Raccoglitori di foglie di superficie', pt: 'Coletores de folhas de superfície', ar: 'مجمعات الأوراق السطحية',
       img: 'assets/surface-collector.jpg',
       desc: {
         en: 'Automatic surface skimming devices that collect leaves and floating debris before they sink.',
         de: 'Automatische Oberflächensammler entfernen Blätter und schwimmenden Schmutz, bevor sie absinken.',
         fr: 'Appareils de skimming automatiques qui collectent feuilles et débris flottants avant leur immersion.',
-        es: 'Dispositivos automáticos de recogida superficial que capturan hojas y residuos flotantes antes de hundirse.'
+        es: 'Dispositivos automáticos de recogida superficial que capturan hojas y residuos flotantes antes de hundirse.',
+        it: 'Dispositivi automatici di skimming che raccolgono foglie e detriti galleggianti prima che affondino.',
+        pt: 'Dispositivos automáticos de limpeza superficial que coletam folhas e detritos flutuantes antes de afundarem.',
+        ar: 'أجهزة كشط سطحية تلقائية تجمع الأوراق والحطام العائم قبل غرقه.'
       }
     }
   },
@@ -81,25 +93,37 @@ window.KARYLITE_DATA = {
       en: 'The wireless pool robot combines cordless operation with automatic cleaning for the pool floor, walls and waterline. It is suitable for distributors seeking a practical residential solution with easy setup, low maintenance and clear technical specifications.',
       de: 'Der kabellose Poolroboter kombiniert kabellosen Betrieb mit automatischer Reinigung von Boden, Wänden und Wasserlinie. Er eignet sich für Händler, die eine praktische Wohnlösung mit einfacher Inbetriebnahme und klaren technischen Daten suchen.',
       fr: 'Le robot de piscine sans fil combine un fonctionnement sans câble et un nettoyage automatique du fond, des parois et de la ligne d’eau. Il convient aux distributeurs recherchant une solution résidentielle pratique et facile à utiliser.',
-      es: 'El robot de piscina inalámbrico combina funcionamiento sin cable y limpieza automática del fondo, las paredes y la línea de agua. Es adecuado para distribuidores que buscan una solución residencial práctica y de fácil instalación.'
+      es: 'El robot de piscina inalámbrico combina funcionamiento sin cable y limpieza automática del fondo, las paredes y la línea de agua. Es adecuado para distribuidores que buscan una solución residencial práctica y de fácil instalación.',
+      it: 'Il robot per piscina senza filo combina il funzionamento senza cavo con la pulizia automatica di fondo, pareti e linea d’acqua. È adatto ai distributori che cercano una soluzione residenziale pratica, facile da usare e con specifiche chiare.',
+      pt: 'O robô de piscina sem fio combina operação sem cabo e limpeza automática do fundo, das paredes e da linha d’água. É adequado para distribuidores que buscam uma solução residencial prática, de fácil instalação e especificações claras.',
+      ar: 'يجمع روبوت حمام السباحة اللاسلكي بين التشغيل بدون كابل والتنظيف التلقائي للأرضية والجدران وخط الماء. وهو مناسب للموزعين الباحثين عن حل منزلي عملي سهل التركيب ومنخفض الصيانة بمواصفات فنية واضحة.'
     },
     wired: {
       en: 'The wired pool robot provides stable power for longer cleaning cycles and larger pools. The model range supports floor, wall and waterline cleaning, with filtration options and cable lengths selected according to pool size and commercial requirements.',
       de: 'Der kabelgebundene Poolroboter bietet stabile Stromversorgung für längere Reinigungszyklen und größere Pools. Die Modellreihe reinigt Boden, Wände und Wasserlinie und ist je nach Poolgröße mit passenden Filtrations- und Kabellängen erhältlich.',
       fr: 'Le robot de piscine filaire offre une alimentation stable pour des cycles de nettoyage plus longs et des piscines plus grandes. La gamme nettoie le fond, les parois et la ligne d’eau, avec des options de filtration et de câble adaptées à la taille du bassin.',
-      es: 'El robot de piscina con cable ofrece alimentación estable para ciclos de limpieza más largos y piscinas grandes. La gama limpia el fondo, las paredes y la línea de agua, con opciones de filtración y longitud de cable según el tamaño de la piscina.'
+      es: 'El robot de piscina con cable ofrece alimentación estable para ciclos de limpieza más largos y piscinas grandes. La gama limpia el fondo, las paredes y la línea de agua, con opciones de filtración y longitud de cable según el tamaño de la piscina.',
+      it: 'Il robot per piscina cablato fornisce alimentazione stabile per cicli di pulizia più lunghi e piscine più grandi. La gamma supporta la pulizia di fondo, pareti e linea d’acqua, con opzioni di filtrazione e lunghezze del cavo in base alle dimensioni e alle esigenze commerciali.',
+      pt: 'O robô de piscina com fio oferece energia estável para ciclos de limpeza mais longos e piscinas maiores. A linha limpa fundo, paredes e linha d’água, com opções de filtração e comprimentos de cabo conforme o tamanho e as necessidades comerciais.',
+      ar: 'يوفر روبوت حمام السباحة السلكي طاقة مستقرة لدورات تنظيف أطول وحمامات سباحة أكبر. تدعم المجموعة تنظيف الأرضية والجدران وخط الماء، مع خيارات الترشيح وأطوال الكابلات حسب حجم المسبح والمتطلبات التجارية.'
     },
     suction: {
       en: 'The compact underwater suction cleaner is designed for targeted debris removal in small pools, spas and shallow areas. It is a practical option for maintenance, spot cleaning and customer-facing retail applications.',
       de: 'Der kompakte Unterwasser-Saugreiniger ist für gezielte Schmutzentfernung in kleinen Pools, Whirlpools und flachen Bereichen konzipiert. Er eignet sich für Wartung, Punktreinigung und den Einzelhandel.',
       fr: 'L’aspirateur sous-marin compact est conçu pour éliminer les débris ciblés dans les petites piscines, spas et zones peu profondes. C’est une option pratique pour l’entretien et le nettoyage localisé.',
-      es: 'El aspirador submarino compacto está diseñado para eliminar residuos específicos en piscinas pequeñas, spas y zonas poco profundas. Es una opción práctica para mantenimiento y limpieza localizada.'
+      es: 'El aspirador submarino compacto está diseñado para eliminar residuos específicos en piscinas pequeñas, spas y zonas poco profundas. Es una opción práctica para mantenimiento y limpieza localizada.',
+      it: 'L’aspiratore subacqueo compatto è progettato per la rimozione mirata dei detriti in piccole piscine, spa e aree poco profonde. È una soluzione pratica per manutenzione, pulizia localizzata e vendita al dettaglio.',
+      pt: 'O aspirador subaquático compacto é projetado para remoção direcionada de detritos em piscinas pequenas, spas e áreas rasas. É uma opção prática para manutenção, limpeza pontual e varejo.',
+      ar: 'تم تصميم المكنسة تحت الماء المدمجة لإزالة الحطام المستهدف في حمامات السباحة الصغيرة والمنتجعات الصحية والمناطق الضحلة. وهي خيار عملي للصيانة والتنظيف الموضعي وتطبيقات البيع بالتجزئة.'
     },
     surface: {
       en: 'The surface collector removes floating leaves and debris before they sink, helping reduce manual skimming and routine maintenance. Battery and solar options are available for different pool sizes and operating conditions.',
       de: 'Der Oberflächensammler entfernt schwimmende Blätter und Schmutz, bevor sie absinken, und reduziert so manuelles Abschöpfen. Akku- und Solarvarianten sind für unterschiedliche Poolgrößen erhältlich.',
       fr: 'Le collecteur de surface retire les feuilles et débris flottants avant qu’ils ne coulent, réduisant ainsi l’écumage manuel. Des versions batterie et solaire sont disponibles selon la taille de la piscine.',
-      es: 'El colector de superficie elimina hojas y residuos flotantes antes de que se hundan, reduciendo el recogido manual. Hay opciones de batería y solar según el tamaño de la piscina.'
+      es: 'El colector de superficie elimina hojas y residuos flotantes antes de que se hundan, reduciendo el recogido manual. Hay opciones de batería y solar según el tamaño de la piscina.',
+      it: 'Il raccoglitore di superficie rimuove foglie e detriti galleggianti prima che affondino, riducendo lo skimming manuale e la manutenzione ordinaria. Sono disponibili opzioni a batteria e solari per diverse dimensioni e condizioni di utilizzo.',
+      pt: 'O coletor de superfície remove folhas e detritos flutuantes antes de afundarem, reduzindo a limpeza manual. Há opções com bateria e energia solar para diferentes tamanhos e condições de operação.',
+      ar: 'يزيل مجمع السطح الأوراق والحطام العائم قبل غرقه، مما يقلل الكشط اليدوي والصيانة الروتينية. تتوفر خيارات البطارية والطاقة الشمسية لأحجام حمامات السباحة وظروف التشغيل المختلفة.'
     }
   },
   cases: [
