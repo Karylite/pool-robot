@@ -1,1 +1,29 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page Not Found | Karylite</title><link rel="stylesheet" href="assets/css/style.css"></head><body data-base="./"><div id="siteHeader"></div><main class="section"><div class="container" style="text-align:center"><span class="eyebrow">404</span><h1>Page not found</h1><p>The page you requested may have moved.</p><a class="btn btn-primary" href="index.html">Return home</a></div></main><div id="siteFooter"></div><script src="assets/js/data.js"></script><script src="assets/js/i18n.js"></script><script src="assets/js/site.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page Not Found | Karylite</title>
+<meta name="robots" content="noindex,follow">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script>
+(function(){
+  var p=location.pathname;
+  var langs=['en','de','fr','es','it','pt','ar'];
+  var m=p.match(/^\/([a-z]{2})\/products\/([^\/]+)\/?$/i);
+  if(m && langs.indexOf(m[1].toLowerCase())>=0){
+    var lang=m[1].toLowerCase();
+    var id=m[2].toLowerCase().replace(/\.html$/,'');
+    location.replace('/'+lang+'/products/'+encodeURIComponent(id)+'/');
+    return;
+  }
+  m=p.match(/^\/products\/(?:products\/)?([^\/]+)\.html$/i);
+  if(m){
+    location.replace('/products/'+encodeURIComponent(m[1])+'.html');
+    return;
+  }
+  location.replace('/products/');
+})();
+</script>
+</head>
+<body data-base="/"><div id="siteHeader"></div><main class="section"><div class="container" style="text-align:center"><span class="eyebrow">404</span><h1>Page not found</h1><p>The page you requested may have moved.</p><a class="btn btn-primary" href="/products/">Browse products</a></div></main><div id="siteFooter"></div><script src="/assets/js/data.js"></script><script src="/assets/js/i18n.js"></script><script src="/assets/js/site.js"></script></body></html>
