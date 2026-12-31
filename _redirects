@@ -1,0 +1,5 @@
+/products/products/:id.html /products/:id.html 301
+/products/products/:id/ /products/:id.html 301
+/products/:id/ /products/:id.html 301
+/:lang/products/:id/ /:lang/products/:id.html 301
+/:lang/products/:id.html /:lang/products/:id/ 301
