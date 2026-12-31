@@ -9,21 +9,24 @@
 <script>
 (function(){
   var p=location.pathname;
-  var langs=['en','de','fr','es','it','pt','ar'];
-  var m=p.match(/^\/([a-z]{2})\/products\/([^\/]+)\/?$/i);
-  if(m && langs.indexOf(m[1].toLowerCase())>=0){
-    var lang=m[1].toLowerCase();
-    var id=m[2].toLowerCase().replace(/\.html$/,'');
-    location.replace('/'+lang+'/products/'+encodeURIComponent(id)+'/');
-    return;
-  }
-  m=p.match(/^\/products\/(?:products\/)?([^\/]+)\.html$/i);
+  var langs=['en','de','fr','es','it','pt','ar','ru','ja'];
+  var lm=p.match(/^\/([a-z]{2})(?:\/|$)/i);
+  var lang=lm && langs.indexOf(lm[1].toLowerCase())>=0 ? lm[1].toLowerCase() : '';
+  var prefix=lang ? '/'+lang : '';
+  var m=p.match(/^\/(?:[a-z]{2}\/)?products\/(?:products\/)?([^\/]+)(?:\.html)?\/?$/i);
   if(m){
-    location.replace('/products/'+encodeURIComponent(m[1])+'.html');
+    var id=encodeURIComponent(m[1].toLowerCase());
+    location.replace(prefix+'/products/'+id+'.html');
     return;
   }
-  location.replace('/products/');
+  if(/^\/(?:[a-z]{2}\/)?products\/?$/i.test(p)){location.replace(prefix+'/products/');return;}
+  if(/^\/(?:[a-z]{2}\/)?cases\/?$/i.test(p)){location.replace(prefix+'/cases/');return;}
+  if(/^\/(?:[a-z]{2}\/)?about\/?$/i.test(p)){location.replace(prefix+'/about.html');return;}
+  if(/^\/(?:[a-z]{2}\/)?contact\/?$/i.test(p)){location.replace(prefix+'/contact.html');return;}
+  if(/^\/(?:[a-z]{2}\/)?factory\/?$/i.test(p)){location.replace(prefix+'/factory.html');return;}
+  if(/^\/(?:[a-z]{2}\/)?service\/?$/i.test(p)){location.replace(prefix+'/service.html');return;}
+  if(/^\/(?:[a-z]{2}\/)?legal\/?$/i.test(p)){location.replace(prefix+'/legal.html');return;}
 })();
 </script>
 </head>
-<body data-base="/"><div id="siteHeader"></div><main class="section"><div class="container" style="text-align:center"><span class="eyebrow">404</span><h1>Page not found</h1><p>The page you requested may have moved.</p><a class="btn btn-primary" href="/products/">Browse products</a></div></main><div id="siteFooter"></div><script src="/assets/js/data.js"></script><script src="/assets/js/i18n.js"></script><script src="/assets/js/site.js"></script></body></html>
+<body data-base="/"><div id="siteHeader"></div><main class="section"><div class="container" style="text-align:center"><span class="eyebrow">404</span><h1>Page not found</h1><p>The page you requested may have moved.</p><a class="btn btn-primary" href="/products/">Browse products</a></div></main><div id="siteFooter"></div><script src="/assets/js/site.js"></script></body></html>
